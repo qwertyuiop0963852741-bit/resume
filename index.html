@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Chen — Personal Portfolio &amp; AI Assistant</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Alex Chen — Digital Product Strategist, Bilingual Communicator, and Web Builder with an integrated AI Customer Service Assistant."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">AC</span>
+        <span class="brand-text" data-profile="name">Alex Chen</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="nav-open-chat">
+          Ask My AI
+        </button>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-profile="availability">Open to internships, collaborations &amp; product roles</span>
+          </div>
+          <h1>
+            Bridging <span class="serif-accent">business strategy</span>, clear communication, and modern web products.
+          </h1>
+          <p class="hero-lead" data-profile="heroBio">
+            Hi, I’m Alex Chen — a Taipei-based digital product strategist and front-end builder focused on turning complex ideas into intuitive, customer-ready web experiences.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" id="hero-open-chat">
+              Chat with My AI Assistant
+            </button>
+            <a href="#projects" class="btn btn-secondary">Explore Projects</a>
+          </div>
+          <p class="hero-note">
+            Have a question about my background, skills, or availability? My AI customer service assistant in the corner knows my full profile.
+          </p>
+        </div>
+
+        <aside class="profile-card" aria-label="Quick profile overview">
+          <div class="profile-card-header">
+            <div class="avatar-circle" aria-hidden="true">AC</div>
+            <div>
+              <h2 data-profile="name">Alex Chen</h2>
+              <p class="muted" data-profile="title">Digital Product &amp; Business Communication Specialist</p>
+            </div>
+          </div>
+
+          <dl class="quick-facts">
+            <div>
+              <dt>Location</dt>
+              <dd data-profile="location">Taipei, Taiwan (Remote Friendly)</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd data-profile="languages">Mandarin (Native), English (Fluent / Business)</dd>
+            </div>
+            <div>
+              <dt>Education</dt>
+              <dd data-profile="education">B.B.A. in International Business &amp; Information Management</dd>
+            </div>
+            <div>
+              <dt>Current Focus</dt>
+              <dd data-profile="focus">AI-assisted workflows, SaaS onboarding, &amp; web UX</dd>
+            </div>
+          </dl>
+
+          <div class="metrics-row">
+            <div class="metric">
+              <strong>3+ yrs</strong>
+              <span>Project &amp; Web Experience</span>
+            </div>
+            <div class="metric">
+              <strong>12+</strong>
+              <span>Cross-functional Launches</span>
+            </div>
+            <div class="metric">
+              <strong>24/7</strong>
+              <span>AI Visitor Support</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker">About Me</p>
+          <h2>Thoughtful communication meets practical execution.</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            I enjoy working at the intersection of <strong>business communication</strong>, <strong>user experience</strong>, and <strong>lightweight web engineering</strong>. Whether preparing an English product pitch for international partners or prototyping an interactive landing page, my goal is always clarity and measurable impact.
+          </p>
+          <p>
+            Over the past three years, I have helped student teams, boutique e-commerce brands, and early-stage SaaS founders structure customer-facing messaging, design clean web interfaces, and automate repetitive reporting using Google Workspace and modern AI APIs.
+          </p>
+          <div class="callout-box">
+            <strong>Simulated Content Notice:</strong> The biography, experience, and project details shown here are sample data created for your portfolio template. You can easily update them inside <code>app.js</code> and <code>Code.gs</code> so both the site and your AI assistant reflect your real story.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Capabilities</p>
+            <h2>Skills &amp; Toolset</h2>
+          </div>
+          <p class="section-sub">A balanced mix of business communication, product thinking, and hands-on technical delivery.</p>
+        </div>
+
+        <div class="cards-grid three-col" id="skills-grid">
+          <article class="card">
+            <span class="card-tag">Communication</span>
+            <h3>Business English &amp; Storytelling</h3>
+            <p>Executive summaries, client proposals, bilingual presentations, and clear stakeholder alignment across global teams.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Product &amp; UX</span>
+            <h3>Web Prototyping &amp; Front-End</h3>
+            <p>Responsive HTML/CSS/JavaScript interfaces, conversion-focused landing pages, and accessible interactive flows.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Automation &amp; AI</span>
+            <h3>Apps Script &amp; LLM Integration</h3>
+            <p>Google Apps Script web backends, OpenRouter / Claude API integrations, and automated customer Q&amp;A assistants.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Background</p>
+            <h2>Experience &amp; Education</h2>
+          </div>
+          <p class="section-sub">Highlights from academic leadership, freelance consulting, and product internships.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2025 — Present</span>
+              <span class="timeline-org">NovaFlow Digital Studio (Freelance)</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Digital Product &amp; AI Workflow Consultant</h3>
+              <p>Built lightweight landing pages hosted on GitHub Pages paired with Google Apps Script backends for small businesses, reducing manual customer inquiry time by 40%.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2024 — 2025</span>
+              <span class="timeline-org">Pacific Bridge SaaS</span>
+            </div>
+            <div class="timeline-content">
+              <h3>International Marketing &amp; Product Intern</h3>
+              <p>Drafted English onboarding guides, conducted user interviews with 25+ overseas trial users, and collaborated with engineers to simplify checkout copy.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2022 — 2026</span>
+              <span class="timeline-org">National Metropolitan University</span>
+            </div>
+            <div class="timeline-content">
+              <h3>B.B.A. in International Business &amp; Information Management</h3>
+              <p>Focused on business English negotiation, e-commerce analytics, and web application design. Led the campus Entrepreneurship Case Competition team to Top 3.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Selected Work</p>
+            <h2>Featured Projects</h2>
+          </div>
+          <p class="section-sub">Practical projects combining clean presentation with real automation.</p>
+        </div>
+
+        <div class="cards-grid three-col">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="card-tag">AI + Web</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Portfolio AI Concierge</h3>
+            <p>Static GitHub Pages portfolio connected to a Google Apps Script serverless endpoint powered by Claude Haiku via OpenRouter with multi-turn reasoning.</p>
+            <ul class="tag-list">
+              <li>HTML/CSS/JS</li>
+              <li>Google Apps Script</li>
+              <li>OpenRouter</li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="card-tag">Business English</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Cross-Border Brand Playbook</h3>
+            <p>Created an English investor deck, FAQ knowledge base, and email outreach templates for a Taiwanese specialty tea brand entering Singapore and Japan.</p>
+            <ul class="tag-list">
+              <li>Go-to-Market</li>
+              <li>Copywriting</li>
+              <li>Pitch Deck</li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="card-tag">Automation</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3>Client Inquiry Triage Sheet</h3>
+            <p>Automated incoming form submissions into Google Sheets with instant categorization and draft English/Mandarin replies via Apps Script.</p>
+            <ul class="tag-list">
+              <li>Google Sheets</li>
+              <li>Apps Script</li>
+              <li>CRM Ops</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-banner">
+        <div>
+          <p class="section-kicker">Get in Touch</p>
+          <h2>Want to collaborate or learn more?</h2>
+          <p class="section-sub">
+            Reach out directly via email or ask my AI customer service assistant anything about my experience, projects, and availability.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:alex.chen.demo@example.com" class="contact-chip">alex.chen.demo@example.com</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-chip">GitHub Profile</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-chip">LinkedIn</a>
+          </div>
+        </div>
+        <div class="contact-cta">
+          <button type="button" class="btn btn-primary" id="contact-open-chat">
+            Ask AI Customer Service
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Alex Chen. Built for GitHub Pages + Google Apps Script.</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Floating AI Customer Service Widget -->
+  <div class="ai-widget" id="ai-widget">
+    <button
+      type="button"
+      class="ai-fab"
+      id="ai-fab"
+      aria-expanded="false"
+      aria-controls="ai-panel"
+    >
+      <span class="ai-fab-icon" aria-hidden="true">AI</span>
+      <span class="ai-fab-label">Ask About Alex</span>
+    </button>
+
+    <section
+      class="ai-panel"
+      id="ai-panel"
+      role="dialog"
+      aria-label="AI Customer Service Assistant"
+      hidden
+    >
+      <header class="ai-panel-header">
+        <div class="ai-header-left">
+          <div class="ai-avatar" aria-hidden="true">AI</div>
+          <div>
+            <h2 class="ai-title">Alex’s AI Assistant</h2>
+            <p class="ai-status" id="ai-status-badge">Demo Mode (Set GAS URL)</p>
+          </div>
+        </div>
+        <div class="ai-header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="ai-settings-toggle"
+            title="Configure Google Apps Script Backend URL"
+            aria-label="Backend Settings"
+          >
+            &#9881;
+          </button>
+          <button
+            type="button"
+            class="icon-btn"
+            id="ai-reset-btn"
+            title="Clear conversation"
+            aria-label="Clear conversation"
+          >
+            &#8635;
+          </button>
+          <button
+            type="button"
+            class="icon-btn"
+            id="ai-close-btn"
+            title="Close chat"
+            aria-label="Close chat"
+          >
+            &times;
+          </button>
+        </div>
+      </header>
+
+      <!-- Optional in-browser backend URL configuration drawer -->
+      <div class="ai-settings-drawer" id="ai-settings-drawer" hidden>
+        <label for="gas-url-input">Google Apps Script Web App URL</label>
+        <p class="ai-settings-help">
+          Paste your deployed <code>/exec</code> URL here for quick testing (saved in your browser), or set <code>GAS_WEB_APP_URL</code> directly in <code>app.js</code> before pushing to GitHub.
+        </p>
+        <div class="ai-settings-row">
+          <input
+            type="url"
+            id="gas-url-input"
+            placeholder="https://script.google.com/macros/s/.../exec"
+          />
+          <button type="button" class="btn btn-primary btn-sm" id="gas-url-save">Save</button>
+        </div>
+      </div>
+
+      <div class="ai-messages" id="ai-messages" aria-live="polite"></div>
+
+      <div class="ai-quick-prompts" id="ai-quick-prompts">
+        <button type="button" class="quick-chip" data-prompt="Who is Alex Chen and what does he specialize in?">
+          Who is Alex?
+        </button>
+        <button type="button" class="quick-chip" data-prompt="What projects has Alex worked on?">
+          Projects
+        </button>
+        <button type="button" class="quick-chip" data-prompt="What languages and skills does Alex have?">
+          Skills &amp; Languages
+        </button>
+        <button type="button" class="quick-chip" data-prompt="How can I contact or work with Alex?">
+          Contact Info
+        </button>
+      </div>
+
+      <form class="ai-input-form" id="ai-input-form">
+        <textarea
+          id="ai-input"
+          rows="1"
+          placeholder="Ask anything about Alex..."
+          aria-label="Ask a question about Alex"
+          required
+        ></textarea>
+        <button type="submit" class="ai-send-btn" id="ai-send-btn" aria-label="Send message">
+          Send
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
